@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pinus oocarpa Schiede ex Schltdl.| UMSNH – FITECMA</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Pinus oocarpa  </h1>
+  <p>Schiede ex Schltdl.
+</p>
+</header>
+
+<section>
+  <h2>Organización taxonómica</h2>
+  <ul>
+    <li>Reino: Plantae</li>
+    <li>División: Tracheophyta</li>
+    <li>Clase: Pinopsida</li>
+    <li>Orden: Pinales</li>
+    <li>Familia: Pinaceae</li>
+    <li>Género: Pinus</li>
+    <li>Especie: <em> Pinus oocarpa Schiede ex Schltdl.</em></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Distribución y ecología</h2>
+  <p>
+   Especie de amplia distribución mesoamericana, presente en climas cálidos-subhúmedos y transiciones templadas.
+  </p>
+</section>
+
+<section>
+  <h2>Secuencia ITS (ITS1–5.8S–ITS2)</h2>
+  <pre>
+NNNNNNNNNNN1223334556666644545554
+CGNGG
+  </pre>
+</section>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="../js/mapas-especies.js"></script>
+
+<script>
+crearMapaEspecie(
+  "map-especie",
+  19.69,
+ -101.198888,
+ "Pinus oocarpa"
+);
+</script>
+
+</body>
+</html>
+<section>
+  <a href="../index.html">← Volver al mapa general</a>
+</section>
+
+<footer>
+  <p>Proyecto académico · FITECMA – UMSNH Colaboradores:Luis María Suárez Rodríguez;María Gloria Solís Guzmán;Pablo López Albarrán & Edgar Manuel Ruíz Pimentel.</p> Referecia de la información Taxonómica:iNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-01-23. https://www.gbif.org/occurrence/1640133918
+</footer>
+
+</body>
+</html>
+<style>
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin:0;
+  background:#f6f6f6;
+}
+header{
+  background:#004225;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+section{
+  background:white;
+  margin:20px;
+  padding:20px;
+  border-radius:8px;
+}
+a{
+  color:#004225;
+  font-weight:bold;
+  text-decoration:none;
+}
+a:hover{ text-decoration:underline; }
+
+#mapa-general,
+#map-especie{
+  height:350px;
+  border-radius:6px;
+  margin-top:10px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:10px;
+}
+
+footer{
+  text-align:center;
+  padding:15px;
+  background:#eaeaea;
+}
+pre{
+  background:#eee;
+  padding:12px;
+  font-size:0.75em;
+  white-space:pre-wrap;
+}
+
+  
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
