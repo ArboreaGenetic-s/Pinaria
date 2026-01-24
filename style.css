@@ -1,0 +1,134 @@
+/* ===============================
+   ESTILOS GENERALES
+   FITECMA – UMSNH
+   =============================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f5;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ===============================
+   ENCABEZADO
+   =============================== */
+
+header {
+  background-color: #0b3d2e;
+  color: #ffffff;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.9rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* ===============================
+   CONTENIDO PRINCIPAL
+   =============================== */
+
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: #ffffff;
+  margin-bottom: 30px;
+  padding: 20px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+section h2 {
+  color: #0b3d2e;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #c8d6cf;
+  padding-bottom: 5px;
+}
+
+/* ===============================
+   MAPA LEAFLET
+   =============================== */
+
+#mapa-general {
+  width: 100%;
+  height: 480px;
+  border-radius: 6px;
+  border: 1px solid #cfd8d3;
+}
+
+/* ===============================
+   LISTADO DE ESPECIES
+   =============================== */
+
+.grid-especies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.grid-especies a {
+  display: block;
+  padding: 15px;
+  text-decoration: none;
+  color: #0b3d2e;
+  background-color: #eef4f1;
+  border: 1px solid #c8d6cf;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.2s ease-in-out;
+}
+
+.grid-especies a:hover {
+  background-color: #0b3d2e;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   PIE DE PÁGINA
+   =============================== */
+
+footer {
+  background-color: #0b3d2e;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   RESPONSIVO
+   =============================== */
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  section h2 {
+    font-size: 1.2rem;
+  }
+
+  #mapa-general {
+    height: 360px;
+  }
+}

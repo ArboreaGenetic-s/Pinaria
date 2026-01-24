@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Identificación genética de pinos de Michoacán | FITECMA–UMSNH</title>
+
+  <!-- ESTILOS LOCALES -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- LEAFLET CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+</head>
+
+<body>
+
+<header>
+  <h1>Identificación genética de pinos de Michoacán</h1>
+  <p>
+    Plataforma académica para la identificación molecular de pinos
+    <em>Pinus</em> de Michoacán, México, basada en el marcador ITS
+    (ITS1–5.8S–ITS2) del ADN ribosomal nuclear, integrando secuencias
+    experimentales con información taxonómica y geográfica.
+  </p>
+  <p><strong>FITECMA / UMSNH / IIQB</strong></p>
+</header>
+
+<main>
+
+  <section>
+    <h2>Mapa general de colecta</h2>
+    <div id="mapa-general"></div>
+  </section>
+
+  <section>
+    <h2>Especies analizadas</h2>
+
+    <div class="grid-especies">
+      <a href="especies/pinus-leiophylla.html">Pinus leiophylla</a>
+      <a href="especies/pinus-pringlei.html">Pinus pringlei</a>
+      <a href="especies/pinus-douglasiana.html">Pinus douglasiana</a>
+      <a href="especies/pinus-montezumae.html">Pinus montezumae</a>
+      <a href="especies/pinus-oocarpa.html">Pinus oocarpa</a>
+      <a href="especies/pinus-martinezii.html">Pinus martinezii</a>
+      <a href="especies/pinus-maximinoi.html">Pinus maximinoi</a>
+      <a href="especies/pinus-teocote.html">Pinus teocote</a>
+      <a href="especies/pinus-lawsonii.html">Pinus lawsonii</a>
+      <a href="especies/pinus-michoacana.html">Pinus michoacana</a>
+      <a href="especies/pinus-pseudostrobus.html">Pinus pseudostrobus</a>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    Proyecto académico · FITECMA – UMSNH – IIQB<br>
+    Colaboradores: Luis María Suárez Rodríguez; María Gloria Solís Guzmán;
+    Pablo López Albarrán; Edgar Manuel Ruíz Pimentel
+  </p>
+</footer>
+
+<!-- LEAFLET JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- SCRIPT DEL MAPA -->
+<script>
+  const map = L.map('mapa-general').setView([19.7, -101.2], 7);
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap contributors'
+  }).addTo(map);
+
+  const especies = [
+    { nombre: "Pinus leiophylla", lat: 19.70, lon: -101.19, url: "especies/pinus-leiophylla.html" },
+    { nombre: "Pinus pringlei", lat: 19.68, lon: -102.02, url: "especies/pinus-pringlei.html" },
+    { nombre: "Pinus douglasiana", lat: 19.42, lon: -102.06, url: "especies/pinus-douglasiana.html" },
+    { nombre: "Pinus montezumae", lat: 19.44, lon: -100.36, url: "especies/pinus-montezumae.html" },
+    { nombre: "Pinus oocarpa", lat: 19.58, lon: -100.92, url: "especies/pinus-oocarpa.html" },
+    { nombre: "Pinus martinezii", lat: 19.51, lon: -101.61, url: "especies/pinus-martinezii.html" },
+    { nombre: "Pinus maximinoi", lat: 18.60, lon: -103.50, url: "especies/pinus-maximinoi.html" },
+    { nombre: "Pinus teocote", lat: 19.78, lon: -100.65, url: "especies/pinus-teocote.html" },
+    { nombre: "Pinus lawsonii", lat: 18.77, lon: -103.16, url: "especies/pinus-lawsonii.html" },
+    { nombre: "Pinus michoacana", lat: 19.65, lon: -102.17, url: "especies/pinus-michoacana.html" },
+    { nombre: "Pinus pseudostrobus", lat: 19.49, lon: -102.44, url: "especies/pinus-pseudostrobus.html" }
+  ];
+
+  especies.forEach(e => {
+    L.marker([e.lat, e.lon])
+      .addTo(map)
+      .bindPopup(`<strong>${e.nombre}</strong><br>
+        <a href="${e.url}">Ver ficha</a>`);
+  });
+</script>
+
+</body>
+</html>
+
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
